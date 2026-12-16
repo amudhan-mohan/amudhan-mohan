@@ -354,7 +354,8 @@ def render_contributions_svg(
         bars_svg.append(
             f'<text x="36" y="{by}" font-family="{font_ui}" font-size="12.5" fill="#3a2d28" text-anchor="start">{escape(label[:26])}</text>'
             f'<rect x="230" y="{by - 10}" width="290" height="8" rx="4" fill="#efe3c8"/>'
-            f'<rect x="230" y="{by - 10}" width="{bar_w:.1f}" height="8" rx="4" fill="#3f7d4e" filter="url(#wob2)"/>'
+            f'<rect x="230" y="{by - 10}" width="0" height="8" rx="4" fill="#3f7d4e" filter="url(#wob2)">'
+            f'<animate attributeName="width" values="0;{bar_w:.1f}" keyTimes="0;1" calcMode="spline" keySplines="0.16 1 0.3 1" dur="0.85s" begin="{0.1 + idx * 0.12:.2f}s" fill="freeze"/></rect>'
             f'<text x="532" y="{by}" font-family="{font_ui}" font-size="12" font-weight="600" fill="#2f6a42" text-anchor="start">{escape(val_str)}</text>'
         )
 
@@ -458,6 +459,8 @@ def main() -> None:
     token = os.environ.get("GH_METRICS_TOKEN") or os.environ.get("GITHUB_TOKEN")
     gql_data = fetch_graphql_breakdown(USERNAME, token) if token else None
 
+    from readme_sync import sync_img_alts
+
     for lang in ("en", "ta"):
         svg = render_contributions_svg(
             total=total,
@@ -468,6 +471,7 @@ def main() -> None:
             badges=badges,
         )
         (ROOT / "assets" / lang / "contributions.svg").write_text(svg, encoding="utf-8")
+        sync_img_alts(lang, {"contributions.svg": svg})
 
     print(
         f"Updated contributions.svg ({total} contributions, {len(days)} days, "

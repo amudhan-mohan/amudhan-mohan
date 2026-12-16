@@ -3,11 +3,12 @@
 from __future__ import annotations
 
 import argparse
-from datetime import date, datetime, timedelta, timezone
+from datetime import date, datetime
 from html import escape
 import json
 from pathlib import Path
 import textwrap
+from zoneinfo import ZoneInfo
 
 ROOT = Path(__file__).resolve().parents[2]
 DATA_PATH = ROOT / ".github" / "data" / "thirukkural.json"
@@ -18,7 +19,7 @@ EN_BTN = ROOT / "assets" / "en" / "olai-btn.svg"
 TA_MEANING = ROOT / "assets" / "ta" / "olai-meaning.svg"
 EN_MEANING = ROOT / "assets" / "en" / "olai-meaning.svg"
 
-IST = timezone(timedelta(hours=5, minutes=30))
+IST = ZoneInfo("Asia/Kolkata")
 # Anchor so day-by-day progression cycles through all 1,330 kurals in order.
 EPOCH = date(2026, 1, 1)
 
@@ -46,23 +47,23 @@ def wrap_lines(text: str, width: int) -> list[str]:
 def tamil_font_size(line1: str, line2: str) -> float:
     """Scale Tamil font size down smoothly for extra-long lines."""
     max_len = max(len(line1), len(line2))
-    if max_len <= 37:
-        return 28.0
-    return round(max(21.0, 28.0 * 37.0 / max_len), 1)
+    if max_len <= 34:
+        return 25.0
+    return round(max(18.5, 25.0 * 34.0 / max_len), 1)
 
 
 def english_font_size(lines: list[str]) -> float:
     """Scale English font size down smoothly so lines stay inside the palm leaf."""
     max_len = max(len(line) for line in lines)
-    if max_len <= 56:
-        return 21.5
-    return round(max(16.0, 21.5 * 56.0 / max_len), 1)
+    if max_len <= 52:
+        return 19.5
+    return round(max(15.0, 19.5 * 52.0 / max_len), 1)
 
 
 def render_shell(aria_label: str, body: str) -> str:
     """Wrap kural content in the shared palm-leaf (Olai Chuvadi) SVG template."""
     return (
-        f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 256" width="1160" height="256" '
+        f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 256" width="820" height="256" '
         f'role="img" aria-label="{escape(aria_label, quote=True)}">\n'
         "<defs>"
         '<filter id="wob" x="-4%" y="-4%" width="108%" height="108%">'
@@ -78,26 +79,26 @@ def render_shell(aria_label: str, body: str) -> str:
         '<feColorMatrix type="matrix" values="0 0 0 0 0.36  0 0 0 0 0.27  0 0 0 0 0.18  0.35 0 0 0 -0.09"/>'
         "</filter>"
         "</defs>\n"
-        '<rect width="1160" height="256" rx="18" fill="#f7f0df"/>'
-        '<rect width="1160" height="256" rx="18" filter="url(#grain)"/>\n'
-        '<path d="M0 128 H112 M1048 128 H1160" stroke="#c4372c" stroke-width="5" '
+        '<rect width="820" height="256" rx="18" fill="#f7f0df"/>'
+        '<rect width="820" height="256" rx="18" filter="url(#grain)"/>\n'
+        '<path d="M0 128 H82 M738 128 H820" stroke="#c4372c" stroke-width="5" '
         'stroke-linecap="round" filter="url(#wob2)"/>\n'
         '<g filter="url(#wob)">'
-        '<path d="M30 28 Q580 14 1130 28 L1138 40 L1138 216 L1130 228 Q580 240 30 228 L22 216 L22 40Z" '
+        '<path d="M24 28 Q410 14 796 28 L804 40 L804 216 L796 228 Q410 240 24 228 L16 216 L16 40Z" '
         'fill="#dccb94"/>'
         "</g>\n"
         '<g clip-path="url(#lf)">'
-        '<path d="M30 28 Q580 14 1130 28 L1138 40 L1138 216 L1130 228 Q580 240 30 228 L22 216 L22 40Z" '
+        '<path d="M24 28 Q410 14 796 28 L804 40 L804 216 L796 228 Q410 240 24 228 L16 216 L16 40Z" '
         'fill="#d5c283" opacity="0.5"/>'
-        '<path d="M30 56 q300 5 600 0 t 570 0" fill="none" stroke="#9a8447" stroke-opacity="0.28" stroke-width="1.6"/>'
-        '<path d="M30 92 q300 -5 600 0 t 570 0" fill="none" stroke="#9a8447" stroke-opacity="0.28" stroke-width="1.6"/>'
-        '<path d="M30 128 q300 5 600 0 t 570 0" fill="none" stroke="#9a8447" stroke-opacity="0.28" stroke-width="1.6"/>'
-        '<path d="M30 164 q300 -5 600 0 t 570 0" fill="none" stroke="#9a8447" stroke-opacity="0.28" stroke-width="1.6"/>'
-        '<path d="M30 200 q300 5 600 0 t 570 0" fill="none" stroke="#9a8447" stroke-opacity="0.28" stroke-width="1.6"/>'
+        '<path d="M24 56 q200 5 400 0 t 380 0" fill="none" stroke="#9a8447" stroke-opacity="0.28" stroke-width="1.6"/>'
+        '<path d="M24 92 q200 -5 400 0 t 380 0" fill="none" stroke="#9a8447" stroke-opacity="0.28" stroke-width="1.6"/>'
+        '<path d="M24 128 q200 5 400 0 t 380 0" fill="none" stroke="#9a8447" stroke-opacity="0.28" stroke-width="1.6"/>'
+        '<path d="M24 164 q200 -5 400 0 t 380 0" fill="none" stroke="#9a8447" stroke-opacity="0.28" stroke-width="1.6"/>'
+        '<path d="M24 200 q200 5 400 0 t 380 0" fill="none" stroke="#9a8447" stroke-opacity="0.28" stroke-width="1.6"/>'
         "</g>\n"
-        '<clipPath id="lf"><rect x="22" y="20" width="1116" height="216"/></clipPath>\n'
-        '<circle cx="112" cy="128" r="12" fill="#f7f0df" stroke="#8a7340" stroke-width="2.5"/>'
-        '<circle cx="1048" cy="128" r="12" fill="#f7f0df" stroke="#8a7340" stroke-width="2.5"/>\n'
+        '<clipPath id="lf"><rect x="16" y="20" width="788" height="216"/></clipPath>\n'
+        '<circle cx="84" cy="128" r="11" fill="#f7f0df" stroke="#8a7340" stroke-width="2.5"/>'
+        '<circle cx="736" cy="128" r="11" fill="#f7f0df" stroke="#8a7340" stroke-width="2.5"/>\n'
         f"{body}"
         "</svg>"
     )
@@ -118,13 +119,17 @@ def build_tamil_svg(kural: dict, tv_year: int) -> str:
     font_ta = "'Noto Serif Tamil','Noto Sans Tamil','Nirmala UI',Latha,'Tamil Sangam MN',serif"
     font_ui = "'Noto Sans Tamil','Nirmala UI',Latha,'Tamil Sangam MN','Noto Sans',sans-serif"
     body = (
-        f'<text x="580" y="64" font-family="{font_ui}" font-size="13.5" font-weight="600" '
+        f'<text x="410" y="64" font-family="{font_ui}" font-size="14.5" font-weight="600" '
         f'fill="#6b5226" text-anchor="middle">{escape(header)}</text>\n'
-        f'<text x="580" y="114" font-family="{font_ta}" font-size="{size}" font-weight="bold" '
-        f'fill="#4a3416" text-anchor="middle">{escape(l1)}</text>\n'
-        f'<text x="580" y="156" font-family="{font_ta}" font-size="{size}" font-weight="bold" '
-        f'fill="#4a3416" text-anchor="middle">{escape(l2)}</text>\n'
-        f'<text x="580" y="198" font-family="{font_ui}" font-size="13" '
+        '<g opacity="0">'
+        '<animate attributeName="opacity" values="0;1" keyTimes="0;1" calcMode="spline" keySplines="0.22 1 0.36 1" dur="0.8s" begin="0.1s" fill="freeze"/>'
+        '<animateTransform attributeName="transform" type="translate" values="0 6;0 0" keyTimes="0;1" calcMode="spline" keySplines="0.22 1 0.36 1" dur="0.8s" begin="0.1s" fill="freeze"/>'
+        f'<text x="136" y="114" font-family="{font_ta}" font-size="{size}" font-weight="bold" '
+        f'fill="#4a3416" text-anchor="start">{escape(l1)}</text>\n'
+        f'<text x="136" y="156" font-family="{font_ta}" font-size="{size}" font-weight="bold" '
+        f'fill="#4a3416" text-anchor="start">{escape(l2)}</text>'
+        '</g>\n'
+        f'<text x="410" y="198" font-family="{font_ui}" font-size="14" '
         f'fill="#6b5226" text-anchor="middle">{escape(meta)}</text>\n'
     )
     return render_shell(aria, body)
@@ -142,13 +147,17 @@ def build_english_svg(kural: dict, tv_year: int) -> str:
     font_serif = "Georgia,'Palatino Linotype',Palatino,'Noto Serif',serif"
     font_ui = "'Segoe UI','Helvetica Neue',Helvetica,Arial,'Noto Sans',sans-serif"
     body = (
-        f'<text x="580" y="64" font-family="{font_ui}" font-size="13.5" font-weight="600" '
+        f'<text x="410" y="64" font-family="{font_ui}" font-size="14.5" font-weight="600" '
         f'fill="#6b5226" text-anchor="middle">{escape(header)}</text>\n'
-        f'<text x="580" y="114" font-family="{font_serif}" font-size="{size}" font-weight="bold" font-style="italic" '
-        f'fill="#4a3416" text-anchor="middle">{escape(line1)}</text>\n'
-        f'<text x="580" y="152" font-family="{font_serif}" font-size="{size}" font-weight="bold" font-style="italic" '
-        f'fill="#4a3416" text-anchor="middle">{escape(line2)}</text>\n'
-        f'<text x="580" y="198" font-family="{font_ui}" font-size="13" '
+        '<g opacity="0">'
+        '<animate attributeName="opacity" values="0;1" keyTimes="0;1" calcMode="spline" keySplines="0.22 1 0.36 1" dur="0.8s" begin="0.1s" fill="freeze"/>'
+        '<animateTransform attributeName="transform" type="translate" values="0 6;0 0" keyTimes="0;1" calcMode="spline" keySplines="0.22 1 0.36 1" dur="0.8s" begin="0.1s" fill="freeze"/>'
+        f'<text x="124" y="114" font-family="{font_serif}" font-size="{size}" font-weight="bold" font-style="italic" '
+        f'fill="#4a3416" text-anchor="start">{escape(line1)}</text>\n'
+        f'<text x="124" y="152" font-family="{font_serif}" font-size="{size}" font-weight="bold" font-style="italic" '
+        f'fill="#4a3416" text-anchor="start">{escape(line2)}</text>'
+        '</g>\n'
+        f'<text x="410" y="198" font-family="{font_ui}" font-size="14" '
         f'fill="#6b5226" text-anchor="middle">{escape(meta)}</text>\n'
     )
     return render_shell(aria, body)
@@ -192,66 +201,79 @@ def render_meaning_card(
     header_font: str,
     sections: list[tuple[str, str, list[str], str, float, bool]],
 ) -> str:
-    """Render a parchment commentary card matching the notebook/postcard aesthetic."""
+    """Render an Olai Chuvadi (palm-leaf manuscript) commentary card matching olai.svg."""
     y = 104
     blocks: list[str] = []
-    for title, title_font, lines, body_font, body_size, body_italic in sections:
+    for s_idx, (title, title_font, lines, body_font, body_size, body_italic) in enumerate(sections):
+        delay = round(0.1 + s_idx * 0.22, 2)
         blocks.append(
-            f'<text x="96" y="{y}" font-family="{escape(title_font, quote=True)}" '
-            f'font-size="14.5" font-weight="bold" fill="#2f6a42" text-anchor="start">{escape(title)}</text>'
+            f'<g opacity="0">'
+            f'<animate attributeName="opacity" values="0;1" keyTimes="0;1" calcMode="spline" keySplines="0.22 1 0.36 1" dur="0.6s" begin="{delay}s" fill="freeze"/>'
+        )
+        blocks.append(
+            f'<text x="124" y="{y}" font-family="{escape(title_font, quote=True)}" '
+            f'font-size="15.5" font-weight="bold" fill="#1f4f30" text-anchor="start">{escape(title)}</text>'
         )
         y += 30
         style_attr = ' font-style="italic"' if body_italic else ""
         for line in lines:
             blocks.append(
-                f'<text x="96" y="{y}" font-family="{escape(body_font, quote=True)}" '
-                f'font-size="{body_size}"{style_attr} fill="#3a2d28" text-anchor="start">{escape(line)}</text>'
+                f'<text x="124" y="{y}" font-family="{escape(body_font, quote=True)}" '
+                f'font-size="{body_size}"{style_attr} fill="#4a3416" text-anchor="start">{escape(line)}</text>'
             )
             y += 29
+        blocks.append("</g>")
         y += 14
 
-    card_h = max(220, y + 12)
-    svg_h = card_h + 24
+    svg_h = max(256, y + 36)
+    leaf_bottom = svg_h - 28
+    mid_y = svg_h // 2
+    leaf_path = (
+        f"M24 28 Q410 14 796 28 L804 40 L804 {leaf_bottom - 12} "
+        f"L796 {leaf_bottom} Q410 {leaf_bottom + 12} 24 {leaf_bottom} "
+        f"L16 {leaf_bottom - 12} L16 40Z"
+    )
 
-    # Ruled paper background lines matching notebook.svg
-    rule_ys = range(94, card_h - 8, 29)
-    rules_svg = "".join(
-        f'<line x1="28" y1="{ry}" x2="1132" y2="{ry}" stroke="#a9c3d8" stroke-opacity="0.55" stroke-width="1.3"/>'
-        for ry in rule_ys
+    veins_svg = "".join(
+        f'<path d="M24 {vy} q200 {5 if i % 2 == 0 else -5} 400 0 t 380 0" '
+        'fill="none" stroke="#9a8447" stroke-opacity="0.25" stroke-width="1.6"/>'
+        for i, vy in enumerate(range(56, leaf_bottom - 14, 36))
     )
 
     return (
-        f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 {svg_h}" width="1160" height="{svg_h}" '
+        f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 {svg_h}" width="820" height="{svg_h}" '
         f'role="img" aria-label="{escape(aria_label, quote=True)}">\n'
         "<defs>"
+        '<filter id="wob" x="-4%" y="-4%" width="108%" height="108%">'
+        '<feTurbulence type="fractalNoise" baseFrequency="0.03" numOctaves="2" seed="4" result="n"/>'
+        '<feDisplacementMap in="SourceGraphic" in2="n" scale="4" xChannelSelector="R" yChannelSelector="G"/>'
+        "</filter>"
         '<filter id="wob2" x="-4%" y="-4%" width="108%" height="108%">'
         '<feTurbulence type="fractalNoise" baseFrequency="0.06" numOctaves="2" seed="11" result="n"/>'
-        '<feDisplacementMap in="SourceGraphic" in2="n" scale="2.2" xChannelSelector="R" yChannelSelector="G"/>'
+        '<feDisplacementMap in="SourceGraphic" in2="n" scale="2.4" xChannelSelector="R" yChannelSelector="G"/>'
         "</filter>"
         '<filter id="grain" x="0" y="0" width="100%" height="100%">'
         '<feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="8"/>'
         '<feColorMatrix type="matrix" values="0 0 0 0 0.36  0 0 0 0 0.27  0 0 0 0 0.18  0.35 0 0 0 -0.09"/>'
         "</filter>"
-        '<filter id="soft" x="-10%" y="-10%" width="120%" height="130%">'
-        '<feGaussianBlur stdDeviation="5"/>'
-        "</filter>"
+        f'<clipPath id="lf_m"><rect x="16" y="20" width="788" height="{svg_h - 40}"/></clipPath>'
         "</defs>\n"
-        f'<rect x="16" y="16" width="1128" height="{card_h}" rx="12" fill="#000" opacity="0.11" filter="url(#soft)"/>\n'
-        f'<rect x="12" y="10" width="1136" height="{card_h}" rx="12" fill="#fffaf0"/>'
-        f'<rect x="12" y="10" width="1136" height="{card_h}" rx="12" filter="url(#grain)"/>\n'
-        f"{rules_svg}\n"
-        f'<line x1="74" y1="10" x2="74" y2="{10 + card_h}" stroke="#c4372c" stroke-opacity="0.48" stroke-width="2"/>\n'
-        '<g transform="rotate(-2 580 12)" filter="url(#wob2)">'
-        '<rect x="500" y="-4" width="160" height="30" fill="#dccb94" opacity="0.85"/>'
+        f'<rect width="820" height="{svg_h}" rx="18" fill="#f7f0df"/>'
+        f'<rect width="820" height="{svg_h}" rx="18" filter="url(#grain)"/>\n'
+        f'<path d="M0 {mid_y} H82 M738 {mid_y} H820" stroke="#c4372c" stroke-width="5" '
+        'stroke-linecap="round" filter="url(#wob2)"/>\n'
+        '<g filter="url(#wob)">'
+        f'<path d="{leaf_path}" fill="#dccb94"/>'
         "</g>\n"
-        '<g transform="translate(1096 54)" filter="url(#wob2)">'
-        '<path d="M0 -14 Q14 -14 14 0 Q14 14 0 14 Q-14 14 -14 0 Q-14 -14 0 -14Z" fill="none" stroke="#c4372c" stroke-width="2"/>'
-        '<path d="M0 -7 L7 0 L0 7 L-7 0Z" fill="none" stroke="#e8a621" stroke-width="1.8"/>'
-        '<circle cx="0" cy="0" r="2" fill="#e8a621"/>'
+        '<g clip-path="url(#lf_m)">'
+        f'<path d="{leaf_path}" fill="#d5c283" opacity="0.5"/>'
+        f"{veins_svg}"
         "</g>\n"
-        f'<text x="96" y="58" font-family="{escape(header_font, quote=True)}" '
-        f'font-size="19" font-weight="bold" fill="#c4372c" text-anchor="start">{escape(header_text)}</text>\n'
-        f'<path d="M96 68 q160 5 320 -2" fill="none" stroke="#e8a621" stroke-width="2.6" stroke-linecap="round" filter="url(#wob2)"/>\n'
+        f'<circle cx="84" cy="{mid_y}" r="11" fill="#f7f0df" stroke="#8a7340" stroke-width="2.5"/>'
+        f'<circle cx="736" cy="{mid_y}" r="11" fill="#f7f0df" stroke="#8a7340" stroke-width="2.5"/>\n'
+        f'<text x="124" y="64" font-family="{escape(header_font, quote=True)}" '
+        f'font-size="18.5" font-weight="bold" fill="#7a2119" text-anchor="start">{escape(header_text)}</text>\n'
+        '<path d="M124 74 q150 4 300 -2" fill="none" stroke="#8a7340" stroke-width="2.2" stroke-linecap="round" filter="url(#wob2)"/>\n'
         + "\n".join(blocks)
         + "\n</svg>"
     )
@@ -260,8 +282,8 @@ def render_meaning_card(
 def build_tamil_meaning_svg(kural: dict) -> str:
     """Render the Tamil commentary card SVG."""
     font_ta = "'Noto Sans Tamil','Nirmala UI',Latha,'Tamil Sangam MN','Noto Sans',sans-serif"
-    mv_lines = wrap_lines(kural["mv"], 76)
-    sp_lines = wrap_lines(kural["sp"], 76)
+    mv_lines = wrap_lines(kural["mv"], 48)
+    sp_lines = wrap_lines(kural["sp"], 48)
     header = f"திருக்குறள் {kural['n']}  ·  {kural['ch_ta']}  ({kural['sec_ta']})"
     aria = f"{header}. மு. வரதராசனார்: {kural['mv']} சாலமன் பாப்பையா: {kural['sp']}"
     return render_meaning_card(
@@ -279,7 +301,7 @@ def build_english_meaning_svg(kural: dict) -> str:
     """Render the English explanation and transliteration card SVG."""
     font_serif = "Georgia,'Palatino Linotype',Palatino,'Noto Serif',serif"
     font_ui = "'Segoe UI','Helvetica Neue',Helvetica,Arial,'Noto Sans',sans-serif"
-    exp_lines = wrap_lines(kural["exp"], 76)
+    exp_lines = wrap_lines(kural["exp"], 50)
     tr_lines = [f"{kural['tr1']}  /", kural["tr2"]]
     header = f"Thirukkural {kural['n']}  ·  {kural['ch_en']}  ({kural['sec_en']})"
     aria = f"{header}. Meaning: {kural['exp']}"
@@ -316,12 +338,24 @@ def main() -> None:
     kurals = json.loads(DATA_PATH.read_text(encoding="utf-8"))
     kural = pick_kural(kurals, args.kural, day)
 
-    TA_OLAI.write_text(build_tamil_svg(kural, tv_year), encoding="utf-8")
-    EN_OLAI.write_text(build_english_svg(kural, tv_year), encoding="utf-8")
-    TA_BTN.write_text(build_toggle_pill(kural, "ta"), encoding="utf-8")
-    EN_BTN.write_text(build_toggle_pill(kural, "en"), encoding="utf-8")
-    TA_MEANING.write_text(build_tamil_meaning_svg(kural), encoding="utf-8")
-    EN_MEANING.write_text(build_english_meaning_svg(kural), encoding="utf-8")
+    ta_olai = build_tamil_svg(kural, tv_year)
+    en_olai = build_english_svg(kural, tv_year)
+    ta_btn = build_toggle_pill(kural, "ta")
+    en_btn = build_toggle_pill(kural, "en")
+    ta_meaning = build_tamil_meaning_svg(kural)
+    en_meaning = build_english_meaning_svg(kural)
+
+    TA_OLAI.write_text(ta_olai, encoding="utf-8")
+    EN_OLAI.write_text(en_olai, encoding="utf-8")
+    TA_BTN.write_text(ta_btn, encoding="utf-8")
+    EN_BTN.write_text(en_btn, encoding="utf-8")
+    TA_MEANING.write_text(ta_meaning, encoding="utf-8")
+    EN_MEANING.write_text(en_meaning, encoding="utf-8")
+
+    from readme_sync import sync_img_alts
+
+    sync_img_alts("ta", {"olai.svg": ta_olai, "olai-btn.svg": ta_btn, "olai-meaning.svg": ta_meaning})
+    sync_img_alts("en", {"olai.svg": en_olai, "olai-btn.svg": en_btn, "olai-meaning.svg": en_meaning})
     print(f"Updated Olai SVGs & meaning cards to Thirukkural #{kural['n']} (TV {tv_year})")
 
 

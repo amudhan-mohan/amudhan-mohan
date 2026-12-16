@@ -3,10 +3,11 @@
 from __future__ import annotations
 
 import argparse
-from datetime import date, datetime, timedelta, timezone
+from datetime import date, datetime
 from html import escape
 from pathlib import Path
 import re
+from zoneinfo import ZoneInfo
 
 ROOT = Path(__file__).resolve().parents[2]
 TA_OUT = ROOT / "assets" / "ta" / "header.svg"
@@ -15,7 +16,7 @@ TA_CREST = ROOT / "assets" / "ta" / "tv-crest.svg"
 EN_CREST = ROOT / "assets" / "en" / "tv-crest.svg"
 PORTRAIT_PATH = ROOT / ".github" / "data" / "thiruvalluvar-portrait.svg"
 
-IST = timezone(timedelta(hours=5, minutes=30))
+IST = ZoneInfo("Asia/Kolkata")
 
 # Verified lunar festival dates (Tiruvannamalai Maha Deepam & Deepavali, 2026-2028)
 KARTHIGAI_DEEPAM_DATES = {date(2026, 11, 24), date(2027, 12, 12), date(2028, 12, 1)}
@@ -55,6 +56,7 @@ def festival_decor(occasion: str | None) -> str:
                 '<path d="M-13 0 Q0 10 13 0 L9 7 Q0 11 -9 7 Z" fill="#b5653a"/>'
                 '<path d="M0 -13 C4 -7 5 -3 0 0 C-5 -3 -4 -7 0 -13Z" fill="#e8a621">'
                 '<animateTransform attributeName="transform" type="scale" values="1 1;1.08 0.92;1 1" '
+                'keyTimes="0;0.5;1" calcMode="spline" keySplines="0.42 0 0.58 1;0.42 0 0.58 1" '
                 'dur="1.8s" repeatCount="indefinite"/>'
                 "</path>"
                 '<circle cx="0" cy="-6" r="2.2" fill="#fffaf0" opacity="0.85"/>'
@@ -141,7 +143,7 @@ BASE_SCENE = (
     '</defs>\n'
     '<rect width="1200" height="430" rx="22" fill="url(#sky)"/>'
     '<rect width="1200" height="430" rx="22" filter="url(#grain)"/>\n'
-    '<g><animateTransform attributeName="transform" type="translate" from="0 90" to="0 0" dur="4s" fill="freeze"/>'
+    '<g><animateTransform attributeName="transform" type="translate" values="0 90;0 0" keyTimes="0;1" calcMode="spline" keySplines="0.16 1 0.3 1" dur="4s" fill="freeze"/>'
     '<circle cx="880" cy="262" r="62" fill="#e8a621" filter="url(#wob)"/>'
     '<g filter="url(#wob2)">'
     '<line x1="956.0" y1="262.0" x2="980.0" y2="262.0" stroke="#e8a621" stroke-width="4" stroke-linecap="round"/>'
@@ -162,10 +164,12 @@ BASE_SCENE = (
     '<line x1="950.2" y1="232.9" x2="972.4" y2="223.7" stroke="#e8a621" stroke-width="4" stroke-linecap="round"/>'
     '<animateTransform attributeName="transform" type="rotate" from="0 880 262" to="360 880 262" dur="120s" repeatCount="indefinite"/>'
     '</g></g>\n'
-    '<path d="M0 0 q9 -9 18 0 q9 -9 18 0" fill="none" stroke="#3a2d28" stroke-width="2.6" stroke-linecap="round" opacity="0.7">'
-    '<animateTransform attributeName="transform" type="translate" values="640 70;1180 36" dur="22s" begin="0s" repeatCount="indefinite"/></path>'
-    '<path d="M0 0 q9 -9 18 0 q9 -9 18 0" fill="none" stroke="#3a2d28" stroke-width="2.6" stroke-linecap="round" opacity="0.7">'
-    '<animateTransform attributeName="transform" type="translate" values="640 96;1180 62" dur="22s" begin="2.2s" repeatCount="indefinite"/></path>\n'
+    '<path d="M0 0 q9 -9 18 0 q9 -9 18 0" fill="none" stroke="#3a2d28" stroke-width="2.6" stroke-linecap="round" opacity="0">'
+    '<animateTransform attributeName="transform" type="translate" values="640 70;1180 36" dur="22s" begin="0s" repeatCount="indefinite"/>'
+    '<animate attributeName="opacity" values="0;0.75;0.75;0" keyTimes="0;0.08;0.9;1" dur="22s" begin="0s" repeatCount="indefinite"/></path>'
+    '<path d="M0 0 q9 -9 18 0 q9 -9 18 0" fill="none" stroke="#3a2d28" stroke-width="2.6" stroke-linecap="round" opacity="0">'
+    '<animateTransform attributeName="transform" type="translate" values="640 96;1180 62" dur="22s" begin="2.2s" repeatCount="indefinite"/>'
+    '<animate attributeName="opacity" values="0;0.75;0.75;0" keyTimes="0;0.08;0.9;1" dur="22s" begin="2.2s" repeatCount="indefinite"/></path>\n'
     '<path d="M0 372 Q260 330 560 362 T1200 350 L1200 430 L0 430Z" fill="#9cc07a" opacity="0.85" filter="url(#wob)"/>\n'
     '<path d="M0 392 Q300 362 640 388 T1200 376 L1200 430 L0 430Z" fill="#3f7d4e" filter="url(#wob)"/>\n'
     '<g fill="#4b3a52" filter="url(#wob2)">'
@@ -290,15 +294,15 @@ def build_header(lang: str, occasion: str | None) -> str:
         aria = f"Amudhan Mohan, B.E. CSE graduate and developer from Tamil Nadu. {en_greet}"
         text_block = (
             f'<text x="60" y="76" font-family="{font_serif}" font-size="{en_size}" font-weight="bold" font-style="italic" '
-            f'fill="#c4372c" text-anchor="start" opacity="0"><animate attributeName="opacity" from="0" to="1" dur="1.4s" fill="freeze"/>{escape(en_greet)}</text>\n'
+            f'fill="#c4372c" text-anchor="start" opacity="0"><animate attributeName="opacity" values="0;1" keyTimes="0;1" calcMode="spline" keySplines="0.22 1 0.36 1" dur="1.4s" fill="freeze"/>{escape(en_greet)}</text>\n'
             f'<text x="60" y="150" font-family="{font_serif}" font-size="74" font-weight="bold" fill="#3a2d28" text-anchor="start">Amudhan Mohan</text>\n'
-            '<g opacity="0"><animate attributeName="opacity" dur="12s" repeatCount="indefinite" keyTimes="0.000;0.040;0.293;0.333;1.000" values="0;1;1;0;0"/>'
+            '<g opacity="0"><animate attributeName="opacity" dur="12s" repeatCount="indefinite" keyTimes="0.000;0.045;0.288;0.333;1.000" calcMode="spline" keySplines="0.42 0 0.58 1;0 0 1 1;0.42 0 0.58 1;0 0 1 1" values="0;1;1;0;0"/>'
             f'<text x="60" y="238" font-family="{font_serif}" font-size="32" font-style="italic" fill="#3a2d28" text-anchor="start">I build tools for students.</text></g>'
-            '<g opacity="0"><animate attributeName="opacity" dur="12s" repeatCount="indefinite" keyTimes="0.000;0.333;0.373;0.627;0.667;1.000" values="0;0;1;1;0;0"/>'
+            '<g opacity="0"><animate attributeName="opacity" dur="12s" repeatCount="indefinite" keyTimes="0.000;0.333;0.378;0.622;0.667;1.000" calcMode="spline" keySplines="0 0 1 1;0.42 0 0.58 1;0 0 1 1;0.42 0 0.58 1;0 0 1 1" values="0;0;1;1;0;0"/>'
             f'<text x="60" y="238" font-family="{font_serif}" font-size="32" font-style="italic" fill="#3a2d28" text-anchor="start">I keep sleepy servers awake.</text></g>'
-            '<g opacity="0"><animate attributeName="opacity" dur="12s" repeatCount="indefinite" keyTimes="0.000;0.667;0.707;0.960;1.000" values="0;0;1;1;0"/>'
+            '<g opacity="0"><animate attributeName="opacity" dur="12s" repeatCount="indefinite" keyTimes="0.000;0.667;0.712;0.955;1.000" calcMode="spline" keySplines="0 0 1 1;0.42 0 0.58 1;0 0 1 1;0.42 0 0.58 1" values="0;0;1;1;0"/>'
             f'<text x="60" y="238" font-family="{font_serif}" font-size="32" font-style="italic" fill="#3a2d28" text-anchor="start">I make websites for clients.</text></g>\n'
-            f'<text x="60" y="296" font-family="{font_serif}" font-size="17" font-style="italic" fill="#7a6a5c" text-anchor="start">B.E. CSE graduate from Annamalai University, Tamil Nadu.</text>\n'
+            f'<text x="60" y="298" font-family="{font_serif}" font-size="20.5" font-style="italic" fill="#5b4636" text-anchor="start">B.E. CSE graduate from Annamalai University, Tamil Nadu.</text>\n'
         )
     else:
         font_ta = "'Noto Sans Tamil','Nirmala UI',Latha,'Tamil Sangam MN','Noto Sans',sans-serif"
@@ -306,15 +310,15 @@ def build_header(lang: str, occasion: str | None) -> str:
         aria = f"அமுதன் மோகன், தமிழ்நாட்டைச் சேர்ந்த B.E. CSE பட்டதாரி மற்றும் டெவலப்பர். {ta_greet}"
         text_block = (
             f'<text x="60" y="76" font-family="{font_ta}" font-size="{ta_size}" font-weight="bold" '
-            f'fill="#c4372c" text-anchor="start" opacity="0"><animate attributeName="opacity" from="0" to="1" dur="1.4s" fill="freeze"/>{escape(ta_greet)}</text>\n'
+            f'fill="#c4372c" text-anchor="start" opacity="0"><animate attributeName="opacity" values="0;1" keyTimes="0;1" calcMode="spline" keySplines="0.22 1 0.36 1" dur="1.4s" fill="freeze"/>{escape(ta_greet)}</text>\n'
             f'<text x="60" y="150" font-family="{font_ta}" font-size="64" font-weight="bold" fill="#3a2d28" text-anchor="start">அமுதன் மோகன்</text>\n'
-            '<g opacity="0"><animate attributeName="opacity" dur="12s" repeatCount="indefinite" keyTimes="0.000;0.040;0.293;0.333;1.000" values="0;1;1;0;0"/>'
+            '<g opacity="0"><animate attributeName="opacity" dur="12s" repeatCount="indefinite" keyTimes="0.000;0.045;0.288;0.333;1.000" calcMode="spline" keySplines="0.42 0 0.58 1;0 0 1 1;0.42 0 0.58 1;0 0 1 1" values="0;1;1;0;0"/>'
             f'<text x="60" y="238" font-family="{font_ta}" font-size="25.5" font-weight="bold" fill="#2f6a42" text-anchor="start">மாணவர்களுக்கான கருவிகளை உருவாக்குகிறேன்.</text></g>'
-            '<g opacity="0"><animate attributeName="opacity" dur="12s" repeatCount="indefinite" keyTimes="0.000;0.333;0.373;0.627;0.667;1.000" values="0;0;1;1;0;0"/>'
+            '<g opacity="0"><animate attributeName="opacity" dur="12s" repeatCount="indefinite" keyTimes="0.000;0.333;0.378;0.622;0.667;1.000" calcMode="spline" keySplines="0 0 1 1;0.42 0 0.58 1;0 0 1 1;0.42 0 0.58 1;0 0 1 1" values="0;0;1;1;0;0"/>'
             f'<text x="60" y="238" font-family="{font_ta}" font-size="26.5" font-weight="bold" fill="#2f6a42" text-anchor="start">உறங்கும் சர்வர்களை விழித்திருக்கச் செய்கிறேன்.</text></g>'
-            '<g opacity="0"><animate attributeName="opacity" dur="12s" repeatCount="indefinite" keyTimes="0.000;0.667;0.707;0.960;1.000" values="0;0;1;1;0"/>'
+            '<g opacity="0"><animate attributeName="opacity" dur="12s" repeatCount="indefinite" keyTimes="0.000;0.667;0.712;0.955;1.000" calcMode="spline" keySplines="0 0 1 1;0.42 0 0.58 1;0 0 1 1;0.42 0 0.58 1" values="0;0;1;1;0"/>'
             f'<text x="60" y="238" font-family="{font_ta}" font-size="21.0" font-weight="bold" fill="#2f6a42" text-anchor="start">வாடிக்கையாளர்களுக்கு இணையதளங்கள் உருவாக்குகிறேன்.</text></g>\n'
-            f'<text x="60" y="296" font-family="{font_mixed}" font-size="17" fill="#7a6a5c" text-anchor="start">அண்ணாமலைப் பல்கலைக்கழக B.E. CSE பட்டதாரி, தமிழ்நாடு.</text>\n'
+            f'<text x="60" y="298" font-family="{font_mixed}" font-size="20" fill="#5b4636" text-anchor="start">அண்ணாமலைப் பல்கலைக்கழக B.E. CSE பட்டதாரி, தமிழ்நாடு.</text>\n'
         )
 
     return (
@@ -336,10 +340,20 @@ def main() -> None:
     occasion = detect_occasion(day)
     tv_year = thiruvalluvar_year(day)
 
-    EN_OUT.write_text(build_header("en", occasion), encoding="utf-8")
-    TA_OUT.write_text(build_header("ta", occasion), encoding="utf-8")
-    EN_CREST.write_text(build_tv_crest("en", tv_year), encoding="utf-8")
-    TA_CREST.write_text(build_tv_crest("ta", tv_year), encoding="utf-8")
+    en_header = build_header("en", occasion)
+    ta_header = build_header("ta", occasion)
+    en_crest = build_tv_crest("en", tv_year)
+    ta_crest = build_tv_crest("ta", tv_year)
+
+    EN_OUT.write_text(en_header, encoding="utf-8")
+    TA_OUT.write_text(ta_header, encoding="utf-8")
+    EN_CREST.write_text(en_crest, encoding="utf-8")
+    TA_CREST.write_text(ta_crest, encoding="utf-8")
+
+    from readme_sync import sync_img_alts
+
+    sync_img_alts("en", {"header.svg": en_header, "tv-crest.svg": en_crest})
+    sync_img_alts("ta", {"header.svg": ta_header, "tv-crest.svg": ta_crest})
     print(f"Updated header.svg & tv-crest.svg for {day.isoformat()} (occasion={occasion or 'regular'}, TV {tv_year})")
 
 

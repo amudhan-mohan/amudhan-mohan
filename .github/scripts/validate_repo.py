@@ -57,6 +57,21 @@ def main() -> int:
         if svg.resolve() not in referenced:
             errors.append(f"Unreferenced SVG asset: {svg.relative_to(ROOT)}")
 
+    # 2b. Validate HTTPS links and bilingual structural parity
+    for md_path, text in ((ta_readme, ta_text), (en_readme, en_text)):
+        for http_url in re.findall(r'http://[^\s"\')<>]+', text):
+            errors.append(f"Unsecured http:// link in {md_path.name}: {http_url}")
+
+    ta_headings = len(re.findall(r"^#{2,3}\s+", ta_text, re.MULTILINE))
+    en_headings = len(re.findall(r"^#{2,3}\s+", en_text, re.MULTILINE))
+    if ta_headings != en_headings:
+        errors.append(f"Heading count mismatch: README.md ({ta_headings}) vs README.en.md ({en_headings})")
+
+    ta_details = len(re.findall(r"<details\b", ta_text))
+    en_details = len(re.findall(r"<details\b", en_text))
+    if ta_details != en_details:
+        errors.append(f"<details> count mismatch: README.md ({ta_details}) vs README.en.md ({en_details})")
+
     # 3. Validate Thirukkural dataset and profile config
     kurals = json.loads((ROOT / ".github" / "data" / "thirukkural.json").read_text(encoding="utf-8"))
     if len(kurals) != 1330:

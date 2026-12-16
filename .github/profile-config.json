@@ -1,3 +1,57 @@
 {
-  "availability": "open"
+  "availability": "open",
+  "skills": [
+    {
+      "en": "Frontend & Mobile",
+      "ta": "இணையம் & மொபைல்",
+      "items": [
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "Tailwind CSS",
+        "React.js",
+        "Next.js",
+        "Apache Cordova"
+      ]
+    },
+    {
+      "en": "Backend & CMS",
+      "ta": "பின்தளம் & CMS",
+      "items": [
+        "Python",
+        "Node.js",
+        "PHP",
+        "Laravel",
+        "WordPress",
+        "MySQL",
+        "phpMyAdmin"
+      ]
+    },
+    {
+      "en": "Databases & Cloud",
+      "ta": "தரவுத்தளம் & கிளவுட்",
+      "items": [
+        "MongoDB",
+        "PostgreSQL",
+        "Redis",
+        "AWS",
+        "cPanel",
+        "Git",
+        "GitHub"
+      ]
+    },
+    {
+      "en": "Testing, Hardware & Media",
+      "ta": "சோதனை, வன்பொருள் & மீடியா",
+      "items": [
+        "Selenium",
+        "Arduino",
+        "Power BI",
+        "Office 365",
+        "Photoshop",
+        "Audition",
+        "Premiere Pro"
+      ]
+    }
+  ]
 }

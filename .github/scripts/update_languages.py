@@ -33,7 +33,7 @@ LANG_COLORS = {
     "PHP": "#4b3a52",
     "C": "#5b4636",
     "C++": "#6b5226",
-    "Svelte": "#b5653a",
+    "Svelte": "#9c522d",
     "EJS": "#2f6a42",
     "Java": "#9c522d",
     "Shell": "#3f7d4e",
@@ -425,7 +425,8 @@ def render_repo_card_svg(r: dict, lang_name: str, color: str, tilt: float, lang:
         '<feGaussianBlur stdDeviation="4.5"/>'
         "</filter>"
         "</defs>\n"
-        f'<g transform="rotate({tilt} 280 118)">\n'
+        f'<g transform="rotate({tilt} 280 118)" opacity="0">\n'
+        '  <animate attributeName="opacity" values="0;1" keyTimes="0;1" calcMode="spline" keySplines="0.22 1 0.36 1" dur="0.55s" fill="freeze"/>\n'
         '  <rect x="22" y="25" width="520" height="196" rx="10" fill="#000" opacity="0.12" filter="url(#soft)"/>\n'
         '  <rect x="18" y="18" width="524" height="198" rx="10" fill="#fffaf0" stroke="#dccb94" stroke-width="1.5" filter="url(#wob2)"/>\n'
         '  <rect x="18" y="18" width="524" height="198" rx="10" filter="url(#grain)"/>\n'
@@ -444,12 +445,13 @@ def render_repo_card_svg(r: dict, lang_name: str, color: str, tilt: float, lang:
     )
 
 
-def build_readme_block(groups: list[tuple[str, list[dict]]], lang: str) -> str:
+def build_readme_block(groups: list[tuple[str, list[dict]]], lang: str, overview_alt: str = "") -> str:
     """Build the interactive <details> showcase block with directly clickable repo cards."""
+    default_alt = "நிரலாக்க அலமாரி" if lang == "ta" else "The Code Shelf"
     lines = [
         START_MARKER,
         '<div align="center">',
-        f'  <img src="assets/{lang}/languages.svg" alt="{"நிரலாக்க அலமாரி" if lang == "ta" else "The Code Shelf"}" width="100%">',
+        f'  <img src="assets/{lang}/languages.svg" alt="{escape(overview_alt or default_alt, quote=True)}" width="100%">',
         "</div>",
         "",
     ]
@@ -474,6 +476,8 @@ def build_readme_block(groups: list[tuple[str, list[dict]]], lang: str) -> str:
             )
             link_item = f'<a href="{escape(rurl, quote=True)}">{escape(r["name"])}</a>'
             homepage = (r.get("homepage") or "").strip()
+            if homepage.startswith("http://github.amudhanmohan.in"):
+                homepage = "https://" + homepage[len("http://"):]
             if homepage.startswith(("http://", "https://")):
                 link_item += f' (<a href="{escape(homepage, quote=True)}">{live_lbl} ↗</a>)'
             text_links.append(link_item)
@@ -532,7 +536,8 @@ def main() -> None:
         for old in asset_dir.glob("lang-*.svg"):
             old.unlink()
 
-        (asset_dir / "languages.svg").write_text(render_overview_svg(groups, lang), encoding="utf-8")
+        overview_svg = render_overview_svg(groups, lang)
+        (asset_dir / "languages.svg").write_text(overview_svg, encoding="utf-8")
 
         for idx, (name, items) in enumerate(groups):
             slug = slugify_lang(name)
@@ -546,8 +551,11 @@ def main() -> None:
                     render_repo_card_svg(r, name, color, tilts[idx_r % len(tilts)], lang), encoding="utf-8"
                 )
 
+        from readme_sync import extract_aria_label
+
+        overview_alt = extract_aria_label(overview_svg) or ""
         readme_path = TA_README if lang == "ta" else EN_README
-        replace_marker_block(readme_path, build_readme_block(groups, lang))
+        replace_marker_block(readme_path, build_readme_block(groups, lang, overview_alt))
 
     print(f"Updated Code Shelf & clickable repo cards ({len(groups)} languages, {len(repos)} repos).")
 
