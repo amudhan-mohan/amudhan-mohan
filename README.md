@@ -34,10 +34,10 @@
 
 <!-- RECENT_WORK:START -->
 <div align="center">
-  <a href="https://ausmarthub.amudhanmohan.in/"><img src="assets/ta/recent-1.svg" alt="ausmarthub (JavaScript): AU Smart Hub is a premium, beautifully designed mobile utility application built for university students. Developed using Apache Cordova and styled with Tailwind CSS, it features a modern glassmorphism UI with seamless Light and Dark mode integration. · புதுப்பிப்பு: டிச ’26" width="400"></a>
-  <a href="https://github.com/amudhan-mohan/adslab"><img src="assets/ta/recent-2.svg" alt="adslab (C): அமுதன் மோகன் உருவாக்கிய திறந்த மூலத் திட்டம். · புதுப்பிப்பு: நவ ’26" width="400"></a>
-  <a href="https://github.com/amudhan-mohan/Personal-Finance-Manager"><img src="assets/ta/recent-3.svg" alt="Personal-Finance-Manager (PHP): அமுதன் மோகன் உருவாக்கிய திறந்த மூலத் திட்டம். · புதுப்பிப்பு: நவ ’26" width="400"></a>
-  <a href="https://github.com/amudhan-mohan/rtslr"><img src="assets/ta/recent-4.svg" alt="rtslr (HTML): அமுதன் மோகன் உருவாக்கிய திறந்த மூலத் திட்டம். · புதுப்பிப்பு: ஏப் ’26" width="400"></a>
+  <a href="https://ausmarthub.amudhanmohan.in/"><img src="assets/ta/recent-1.svg" alt="ausmarthub (JavaScript): AU Smart Hub is a premium, beautifully designed mobile utility application built for university students. Developed using Apache Cordova and styled with Tailwind CSS, it features a modern glassmorphism UI with seamless Light and Dark mode integration. · புதுப்பிப்பு: டிச ’2026" width="400"></a>
+  <a href="https://github.com/amudhan-mohan/adslab"><img src="assets/ta/recent-2.svg" alt="adslab (C): அமுதன் மோகன் உருவாக்கிய திறந்த மூலத் திட்டம். · புதுப்பிப்பு: நவ ’2026" width="400"></a>
+  <a href="https://github.com/amudhan-mohan/Personal-Finance-Manager"><img src="assets/ta/recent-3.svg" alt="Personal-Finance-Manager (PHP): அமுதன் மோகன் உருவாக்கிய திறந்த மூலத் திட்டம். · புதுப்பிப்பு: நவ ’2026" width="400"></a>
+  <a href="https://github.com/amudhan-mohan/rtslr"><img src="assets/ta/recent-4.svg" alt="rtslr (HTML): அமுதன் மோகன் உருவாக்கிய திறந்த மூலத் திட்டம். · புதுப்பிப்பு: ஏப் ’2026" width="400"></a>
 </div>
 <!-- RECENT_WORK:END -->
 

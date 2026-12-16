@@ -108,7 +108,7 @@ def contrast_ink(hex_color: str) -> str:
 def format_month_year(iso_ts: str, lang: str) -> str:
     dt = datetime.fromisoformat(iso_ts.replace("Z", "+00:00"))
     months = MONTHS_TA if lang == "ta" else MONTHS_EN
-    return f"{months[dt.month - 1]} ’{dt.strftime('%y')}"
+    return f"{months[dt.month - 1]} ’{dt.strftime('%Y')}"
 
 
 def estimate_text_px(text: str, font_size: float) -> float:
