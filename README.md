@@ -46,7 +46,7 @@
 <br>
 
 <div align="center">
-  <a href="https://github.com/amudhan-mohan?tab=repositories"><img src="assets/ta/pulse.svg" alt="சமீபத்திய GitHub செயல்பாடு: ausmarthub (JavaScript · டிச 10) · adslab (C · நவ 21). 18 பொதுத் திட்டங்கள் · 2022 முதல். இணையதளத் திட்டம் (amudhanmohan.in): Attendance Management System (LMS) (16 திட்டங்கள்)." width="100%"></a>
+  <a href="https://github.com/amudhan-mohan?tab=repositories"><img src="assets/ta/pulse.svg" alt="சமீபத்திய GitHub செயல்பாடு: ausmarthub (JavaScript · டிச 10) · adslab (C · நவ 21). 18 பொதுத் திட்டங்கள் · 2022 முதல். இணையதளத் திட்டம் (amudhanmohan.in): Attendance Management System (LMS) (12 திட்டங்கள்)." width="100%"></a>
 </div>
 
 <br>
@@ -54,7 +54,7 @@
 ## GitHub பங்களிப்புகள்
 
 <div align="center">
-  <a href="https://github.com/amudhan-mohan"><img src="assets/ta/contributions.svg" alt="கடந்த ஆண்டில் 173 பங்களிப்புகள். செயல் நாட்கள்: 63 · சிறந்த தொடர்ச்சி: 4 நாட்கள். சாதனைகள்: Pull Shark, YOLO. ஜன 2022 முதல் கணக்கு." width="100%"></a>
+  <a href="https://github.com/amudhan-mohan"><img src="assets/ta/contributions.svg" alt="கடந்த ஆண்டில் 176 பங்களிப்புகள். செயல் நாட்கள்: 64 · சிறந்த தொடர்ச்சி: 4 நாட்கள். சாதனைகள்: Pull Shark, YOLO. ஜன 2022 முதல் கணக்கு." width="100%"></a>
 </div>
 
 <br>
@@ -189,14 +189,14 @@ Render-இன் இலவச வெப் சர்வீஸ், 15 நிம�
 
 <a name="daily-kural"></a>
 <div align="center">
-  <img src="assets/ta/olai.svg" alt="திருக்குறள் 351 (மெய்யுணர்தல், திருவள்ளுவர் ஆண்டு 2057): பொருளல்ல வற்றைப் பொருளென்று உணரும் மருளானாம் மாணாப் பிறப்பு." width="100%">
+  <img src="assets/ta/olai.svg" alt="திருக்குறள் 352 (மெய்யுணர்தல், திருவள்ளுவர் ஆண்டு 2057): இருள்நீங்கி இன்பம் பயக்கும் மருள்நீங்கி மாசறு காட்சி யவர்க்கு." width="100%">
 </div>
 
 <div align="center">
   <details>
-    <summary><img src="assets/ta/olai-btn.svg" alt="குறள் 351 · பொருள் &amp; விளக்கம் காண்க" width="310" align="absmiddle"></summary>
+    <summary><img src="assets/ta/olai-btn.svg" alt="குறள் 352 · பொருள் &amp; விளக்கம் காண்க" width="310" align="absmiddle"></summary>
     <br>
-    <img src="assets/ta/olai-meaning.svg" alt="திருக்குறள் 351 · மெய்யுணர்தல் (அறத்துப்பால்). மு. வரதராசனார்: மெய்ப்பொருள் அல்லாதவைகளை மெய்ப்பொருள் என்று தவறாக உணர்கின்ற மயக்க உணர்வால் சிறப்பில்லாத துன்பப் பிறவி உண்டாகும். சாலமன் பாப்பையா: பொய்யானவற்றை மெய் என்று எண்ணும் மயக்கத்தால் இழிவான பிறப்பு வரும்." width="100%">
+    <img src="assets/ta/olai-meaning.svg" alt="திருக்குறள் 352 · மெய்யுணர்தல் (அறத்துப்பால்). மு. வரதராசனார்: மயக்கம் நீங்கிக் குற்றம் அற்ற மெய்யுணர்வை உடையவர்க்கு, அம் மெய்யுணர்வு அறியாமையை நீக்கி இன்ப நிலையைக்கொடுக்கும். சாலமன் பாப்பையா: மயக்கத்திலிருந்து விலகிக் குற்றமற்ற மெய்‌யை உணரும் நிலையை அடைந்தவர்க்கு, அந்நிலை துன்ப இருளை விலக்கும்; இன்ப நிலையைக் கொடுக்கும்." width="100%">
   </details>
 </div>
 

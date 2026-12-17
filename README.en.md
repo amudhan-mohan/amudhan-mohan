@@ -46,7 +46,7 @@ I'm **Amudhan Mohan (Amudhan M)**, a B.E. Computer Science and Engineering gradu
 <br>
 
 <div align="center">
-  <a href="https://github.com/amudhan-mohan?tab=repositories"><img src="assets/en/pulse.svg" alt="Recent GitHub activity: ausmarthub (JavaScript · Dec 10) · adslab (C · Nov 21). 18 public repos · since 2022. Portfolio (amudhanmohan.in): Attendance Management System (LMS) (16 projects)." width="100%"></a>
+  <a href="https://github.com/amudhan-mohan?tab=repositories"><img src="assets/en/pulse.svg" alt="Recent GitHub activity: ausmarthub (JavaScript · Dec 10) · adslab (C · Nov 21). 18 public repos · since 2022. Portfolio (amudhanmohan.in): Attendance Management System (LMS) (12 projects)." width="100%"></a>
 </div>
 
 <br>
@@ -54,7 +54,7 @@ I'm **Amudhan Mohan (Amudhan M)**, a B.E. Computer Science and Engineering gradu
 ## GitHub contributions
 
 <div align="center">
-  <a href="https://github.com/amudhan-mohan"><img src="assets/en/contributions.svg" alt="173 contributions in the last year. Active days: 63 · Best streak: 4d. Achievements: Pull Shark, YOLO. Joined Jan 2022." width="100%"></a>
+  <a href="https://github.com/amudhan-mohan"><img src="assets/en/contributions.svg" alt="176 contributions in the last year. Active days: 64 · Best streak: 4d. Achievements: Pull Shark, YOLO. Joined Jan 2022." width="100%"></a>
 </div>
 
 <br>
@@ -189,14 +189,14 @@ Render puts a free web service to sleep after 15 minutes without traffic, and th
 
 <a name="daily-kural"></a>
 <div align="center">
-  <img src="assets/en/olai.svg" alt="Thirukkural 351 (Truth-Conciousness, Thiruvalluvar Year 2057): Of things devoid of truth as real things men deem;-Cause of degraded birth the fond delusive dream" width="100%">
+  <img src="assets/en/olai.svg" alt="Thirukkural 352 (Truth-Conciousness, Thiruvalluvar Year 2057): Darkness departs, and rapture springs to men who see, The mystic vision pure, from all delusion free" width="100%">
 </div>
 
 <div align="center">
   <details>
-    <summary><img src="assets/en/olai-btn.svg" alt="Kural 351 · Read explanation" width="260" align="absmiddle"></summary>
+    <summary><img src="assets/en/olai-btn.svg" alt="Kural 352 · Read explanation" width="260" align="absmiddle"></summary>
     <br>
-    <img src="assets/en/olai-meaning.svg" alt="Thirukkural 351 · Truth-Conciousness (Virtue). Meaning: Inglorious births are produced by the confusion (of mind) which considers those things to be real which are not real" width="100%">
+    <img src="assets/en/olai-meaning.svg" alt="Thirukkural 352 · Truth-Conciousness (Virtue). Meaning: A clear, undimmed vision of things will deliver its possessors from the darkness of future births, and confer the felicity (of heaven)" width="100%">
   </details>
 </div>
 
