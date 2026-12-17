@@ -54,7 +54,7 @@ I'm **Amudhan Mohan (Amudhan M)**, a B.E. Computer Science and Engineering gradu
 ## GitHub contributions
 
 <div align="center">
-  <a href="https://github.com/amudhan-mohan"><img src="assets/en/contributions.svg" alt="167 contributions in the last year. Active days: 62 · Best streak: 4d. Achievements: Pull Shark, YOLO. Joined Jan 2022." width="100%"></a>
+  <a href="https://github.com/amudhan-mohan"><img src="assets/en/contributions.svg" alt="173 contributions in the last year. Active days: 63 · Best streak: 4d. Achievements: Pull Shark, YOLO. Joined Jan 2022." width="100%"></a>
 </div>
 
 <br>
@@ -189,14 +189,14 @@ Render puts a free web service to sleep after 15 minutes without traffic, and th
 
 <a name="daily-kural"></a>
 <div align="center">
-  <img src="assets/en/olai.svg" alt="Thirukkural 350 (Renunciation, Thiruvalluvar Year 2057): Cling thou to that which He, to Whom nought clings, hath bid thee cling, Cling to that bond, to get thee free from every clinging thing" width="100%">
+  <img src="assets/en/olai.svg" alt="Thirukkural 351 (Truth-Conciousness, Thiruvalluvar Year 2057): Of things devoid of truth as real things men deem;-Cause of degraded birth the fond delusive dream" width="100%">
 </div>
 
 <div align="center">
   <details>
-    <summary><img src="assets/en/olai-btn.svg" alt="Kural 350 · Read explanation" width="260" align="absmiddle"></summary>
+    <summary><img src="assets/en/olai-btn.svg" alt="Kural 351 · Read explanation" width="260" align="absmiddle"></summary>
     <br>
-    <img src="assets/en/olai-meaning.svg" alt="Thirukkural 350 · Renunciation (Virtue). Meaning: Desire the desire of Him who is without desire; in order to renounce desire, desire that desire" width="100%">
+    <img src="assets/en/olai-meaning.svg" alt="Thirukkural 351 · Truth-Conciousness (Virtue). Meaning: Inglorious births are produced by the confusion (of mind) which considers those things to be real which are not real" width="100%">
   </details>
 </div>
 
