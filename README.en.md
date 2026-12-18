@@ -189,14 +189,14 @@ Render puts a free web service to sleep after 15 minutes without traffic, and th
 
 <a name="daily-kural"></a>
 <div align="center">
-  <img src="assets/en/olai.svg" alt="Thirukkural 352 (Truth-Conciousness, Thiruvalluvar Year 2057): Darkness departs, and rapture springs to men who see, The mystic vision pure, from all delusion free" width="100%">
+  <img src="assets/en/olai.svg" alt="Thirukkural 353 (Truth-Conciousness, Thiruvalluvar Year 2057): When doubts disperse, and mists of error rollAway, nearer is heav&#x27;n than earth to sage&#x27;s soul" width="100%">
 </div>
 
 <div align="center">
   <details>
-    <summary><img src="assets/en/olai-btn.svg" alt="Kural 352 · Read explanation" width="260" align="absmiddle"></summary>
+    <summary><img src="assets/en/olai-btn.svg" alt="Kural 353 · Read explanation" width="260" align="absmiddle"></summary>
     <br>
-    <img src="assets/en/olai-meaning.svg" alt="Thirukkural 352 · Truth-Conciousness (Virtue). Meaning: A clear, undimmed vision of things will deliver its possessors from the darkness of future births, and confer the felicity (of heaven)" width="100%">
+    <img src="assets/en/olai-meaning.svg" alt="Thirukkural 353 · Truth-Conciousness (Virtue). Meaning: Heaven is nearer than earth to those men of purified minds who are freed from from doubt" width="100%">
   </details>
 </div>
 
