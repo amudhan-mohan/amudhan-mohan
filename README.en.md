@@ -189,14 +189,14 @@ Render puts a free web service to sleep after 15 minutes without traffic, and th
 
 <a name="daily-kural"></a>
 <div align="center">
-  <img src="assets/en/olai.svg" alt="Thirukkural 354 (Truth-Conciousness, Thiruvalluvar Year 2057): Five-fold perception gained, what benefits accrueTo them whose spirits lack perception of the true" width="100%">
+  <img src="assets/en/olai.svg" alt="Thirukkural 355 (Truth-Conciousness, Thiruvalluvar Year 2057): Whatever thing, of whatsoever kind it be,&#x27;Tis wisdom&#x27;s part in each the very thing to see" width="100%">
 </div>
 
 <div align="center">
   <details>
-    <summary><img src="assets/en/olai-btn.svg" alt="Kural 354 · Read explanation" width="260" align="absmiddle"></summary>
+    <summary><img src="assets/en/olai-btn.svg" alt="Kural 355 · Read explanation" width="260" align="absmiddle"></summary>
     <br>
-    <img src="assets/en/olai-meaning.svg" alt="Thirukkural 354 · Truth-Conciousness (Virtue). Meaning: Even those who have all the knowledge which can be attained by the five senses, will derive no benefit from it, if they are without a knowledge of the true nature of things" width="100%">
+    <img src="assets/en/olai-meaning.svg" alt="Thirukkural 355 · Truth-Conciousness (Virtue). Meaning: (True) knowledge is the perception concerning every thing of whatever kind, that that thing is the true thing" width="100%">
   </details>
 </div>
 
