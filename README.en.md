@@ -189,14 +189,14 @@ Render puts a free web service to sleep after 15 minutes without traffic, and th
 
 <a name="daily-kural"></a>
 <div align="center">
-  <img src="assets/en/olai.svg" alt="Thirukkural 355 (Truth-Conciousness, Thiruvalluvar Year 2057): Whatever thing, of whatsoever kind it be,&#x27;Tis wisdom&#x27;s part in each the very thing to see" width="100%">
+  <img src="assets/en/olai.svg" alt="Thirukkural 356 (Truth-Conciousness, Thiruvalluvar Year 2057): Who learn, and here the knowledge of the true obtain, Shall find the path that hither cometh not again" width="100%">
 </div>
 
 <div align="center">
   <details>
-    <summary><img src="assets/en/olai-btn.svg" alt="Kural 355 · Read explanation" width="260" align="absmiddle"></summary>
+    <summary><img src="assets/en/olai-btn.svg" alt="Kural 356 · Read explanation" width="260" align="absmiddle"></summary>
     <br>
-    <img src="assets/en/olai-meaning.svg" alt="Thirukkural 355 · Truth-Conciousness (Virtue). Meaning: (True) knowledge is the perception concerning every thing of whatever kind, that that thing is the true thing" width="100%">
+    <img src="assets/en/olai-meaning.svg" alt="Thirukkural 356 · Truth-Conciousness (Virtue). Meaning: They, who in this birth have learned to know the True Being, enter the road which returns not into this world" width="100%">
   </details>
 </div>
 
