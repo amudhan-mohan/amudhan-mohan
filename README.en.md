@@ -189,14 +189,14 @@ Render puts a free web service to sleep after 15 minutes without traffic, and th
 
 <a name="daily-kural"></a>
 <div align="center">
-  <img src="assets/en/olai.svg" alt="Thirukkural 357 (Truth-Conciousness, Thiruvalluvar Year 2057): The mind that knows with certitude what is, and ponders well, Its thoughts on birth again to other life need not to dwell" width="100%">
+  <img src="assets/en/olai.svg" alt="Thirukkural 358 (Truth-Conciousness, Thiruvalluvar Year 2057): When folly, cause of births, departs; and soul can viewThe truth of things, man&#x27;s dignity- &#x27;tis wisdom true" width="100%">
 </div>
 
 <div align="center">
   <details>
-    <summary><img src="assets/en/olai-btn.svg" alt="Kural 357 · Read explanation" width="260" align="absmiddle"></summary>
+    <summary><img src="assets/en/olai-btn.svg" alt="Kural 358 · Read explanation" width="260" align="absmiddle"></summary>
     <br>
-    <img src="assets/en/olai-meaning.svg" alt="Thirukkural 357 · Truth-Conciousness (Virtue). Meaning: Let it not be thought that there is another birth for him whose mind having thoroughly considered (all it has been taught) has known the True Being" width="100%">
+    <img src="assets/en/olai-meaning.svg" alt="Thirukkural 358 · Truth-Conciousness (Virtue). Meaning: True knowledge consists in the removal of ignorance; which is (the cause of) births, and the perception of the True Being who is (the bestower of) heaven" width="100%">
   </details>
 </div>
 
