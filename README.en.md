@@ -54,7 +54,7 @@ I'm **Amudhan Mohan (Amudhan M)**, a B.E. Computer Science and Engineering gradu
 ## GitHub contributions
 
 <div align="center">
-  <a href="https://github.com/amudhan-mohan"><img src="assets/en/contributions.svg" alt="176 contributions in the last year. Active days: 64 · Best streak: 4d. Achievements: Pull Shark, YOLO. Joined Jan 2022." width="100%"></a>
+  <a href="https://github.com/amudhan-mohan"><img src="assets/en/contributions.svg" alt="178 contributions in the last year. Active days: 65 · Best streak: 4d. Achievements: Pull Shark, YOLO. Joined Jan 2022." width="100%"></a>
 </div>
 
 <br>
@@ -189,14 +189,14 @@ Render puts a free web service to sleep after 15 minutes without traffic, and th
 
 <a name="daily-kural"></a>
 <div align="center">
-  <img src="assets/en/olai.svg" alt="Thirukkural 358 (Truth-Conciousness, Thiruvalluvar Year 2057): When folly, cause of births, departs; and soul can viewThe truth of things, man&#x27;s dignity- &#x27;tis wisdom true" width="100%">
+  <img src="assets/en/olai.svg" alt="Thirukkural 359 (Truth-Conciousness, Thiruvalluvar Year 2057): The true &#x27;support&#x27; who knows- rejects &#x27;supports&#x27; he sought before-Sorrow that clings all destroys, shall cling to him no more" width="100%">
 </div>
 
 <div align="center">
   <details>
-    <summary><img src="assets/en/olai-btn.svg" alt="Kural 358 · Read explanation" width="260" align="absmiddle"></summary>
+    <summary><img src="assets/en/olai-btn.svg" alt="Kural 359 · Read explanation" width="260" align="absmiddle"></summary>
     <br>
-    <img src="assets/en/olai-meaning.svg" alt="Thirukkural 358 · Truth-Conciousness (Virtue). Meaning: True knowledge consists in the removal of ignorance; which is (the cause of) births, and the perception of the True Being who is (the bestower of) heaven" width="100%">
+    <img src="assets/en/olai-meaning.svg" alt="Thirukkural 359 · Truth-Conciousness (Virtue). Meaning: He who so lives as to know Him who is the support of all things and abandon all desire, will be freed from the evils which would otherwise cleave to him and destroy (his efforts after absorption)" width="100%">
   </details>
 </div>
 
