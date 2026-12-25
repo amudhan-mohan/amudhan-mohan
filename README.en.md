@@ -189,14 +189,14 @@ Render puts a free web service to sleep after 15 minutes without traffic, and th
 
 <a name="daily-kural"></a>
 <div align="center">
-  <img src="assets/en/olai.svg" alt="Thirukkural 359 (Truth-Conciousness, Thiruvalluvar Year 2057): The true &#x27;support&#x27; who knows- rejects &#x27;supports&#x27; he sought before-Sorrow that clings all destroys, shall cling to him no more" width="100%">
+  <img src="assets/en/olai.svg" alt="Thirukkural 360 (Truth-Conciousness, Thiruvalluvar Year 2057): When lust and wrath and error&#x27;s triple tyranny is o&#x27;er, Their very names for aye extinct, then pain shall be no more" width="100%">
 </div>
 
 <div align="center">
   <details>
-    <summary><img src="assets/en/olai-btn.svg" alt="Kural 359 · Read explanation" width="260" align="absmiddle"></summary>
+    <summary><img src="assets/en/olai-btn.svg" alt="Kural 360 · Read explanation" width="260" align="absmiddle"></summary>
     <br>
-    <img src="assets/en/olai-meaning.svg" alt="Thirukkural 359 · Truth-Conciousness (Virtue). Meaning: He who so lives as to know Him who is the support of all things and abandon all desire, will be freed from the evils which would otherwise cleave to him and destroy (his efforts after absorption)" width="100%">
+    <img src="assets/en/olai-meaning.svg" alt="Thirukkural 360 · Truth-Conciousness (Virtue). Meaning: If the very names of these three things, desire, anger, and confusion of mind, be destroyed, then will also perish evils (which flow from them)" width="100%">
   </details>
 </div>
 
