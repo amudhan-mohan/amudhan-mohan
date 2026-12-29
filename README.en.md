@@ -189,14 +189,14 @@ Render puts a free web service to sleep after 15 minutes without traffic, and th
 
 <a name="daily-kural"></a>
 <div align="center">
-  <img src="assets/en/olai.svg" alt="Thirukkural 362 (Curbing of Desire, Thiruvalluvar Year 2057): If desire you feel, freedom from changing birth require!&#x27;I&#x27; will come, if you desire to &#x27;scape, set free from all desire" width="100%">
+  <img src="assets/en/olai.svg" alt="Thirukkural 363 (Curbing of Desire, Thiruvalluvar Year 2057): No glorious wealth is here like freedom from desire; To bliss like this not even there can soul aspire" width="100%">
 </div>
 
 <div align="center">
   <details>
-    <summary><img src="assets/en/olai-btn.svg" alt="Kural 362 · Read explanation" width="260" align="absmiddle"></summary>
+    <summary><img src="assets/en/olai-btn.svg" alt="Kural 363 · Read explanation" width="260" align="absmiddle"></summary>
     <br>
-    <img src="assets/en/olai-meaning.svg" alt="Thirukkural 362 · Curbing of Desire (Virtue). Meaning: If anything be desired, freedom from births should be desired; that (freedom from births) will be attained by desiring to be without desire" width="100%">
+    <img src="assets/en/olai-meaning.svg" alt="Thirukkural 363 · Curbing of Desire (Virtue). Meaning: There is in this world no excellence equal to freedom from desire; and even in that world, there is nothing like it" width="100%">
   </details>
 </div>
 
