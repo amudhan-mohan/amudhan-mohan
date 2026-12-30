@@ -54,7 +54,7 @@ I'm **Amudhan Mohan (Amudhan M)**, a B.E. Computer Science and Engineering gradu
 ## GitHub contributions
 
 <div align="center">
-  <a href="https://github.com/amudhan-mohan"><img src="assets/en/contributions.svg" alt="178 contributions in the last year. Active days: 65 · Best streak: 4d. Achievements: Pull Shark, YOLO. Joined Jan 2022." width="100%"></a>
+  <a href="https://github.com/amudhan-mohan"><img src="assets/en/contributions.svg" alt="180 contributions in the last year. Active days: 66 · Best streak: 4d. Achievements: Pull Shark, YOLO. Joined Jan 2022." width="100%"></a>
 </div>
 
 <br>
@@ -189,14 +189,14 @@ Render puts a free web service to sleep after 15 minutes without traffic, and th
 
 <a name="daily-kural"></a>
 <div align="center">
-  <img src="assets/en/olai.svg" alt="Thirukkural 364 (Curbing of Desire, Thiruvalluvar Year 2057): Desire&#x27;s decease as purity men know; That, too, from yearning search for truth will grow" width="100%">
+  <img src="assets/en/olai.svg" alt="Thirukkural 365 (Curbing of Desire, Thiruvalluvar Year 2057): Men freed from bonds of strong desire are free; None other share such perfect liberty" width="100%">
 </div>
 
 <div align="center">
   <details>
-    <summary><img src="assets/en/olai-btn.svg" alt="Kural 364 · Read explanation" width="260" align="absmiddle"></summary>
+    <summary><img src="assets/en/olai-btn.svg" alt="Kural 365 · Read explanation" width="260" align="absmiddle"></summary>
     <br>
-    <img src="assets/en/olai-meaning.svg" alt="Thirukkural 364 · Curbing of Desire (Virtue). Meaning: Purity (of mind) consists in freedom from desire; and that (freedom from desire) is the fruit of the love of truth" width="100%">
+    <img src="assets/en/olai-meaning.svg" alt="Thirukkural 365 · Curbing of Desire (Virtue). Meaning: They are said to be free (from future birth) who are freed from desire; all others (who, whatever else they may be free from, are not freed from desire) are not thus free" width="100%">
   </details>
 </div>
 
