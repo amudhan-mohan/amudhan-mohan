@@ -7,7 +7,7 @@
 <br>
 
 <div align="center">
-  <img src="assets/en/header.svg" alt="Amudhan Mohan, B.E. CSE graduate and developer from Tamil Nadu. Happy New Year!" width="100%">
+  <img src="assets/en/header.svg" alt="Amudhan Mohan, B.E. CSE graduate and developer from Tamil Nadu. Hello!" width="100%">
 </div>
 
 <br>
@@ -189,14 +189,14 @@ Render puts a free web service to sleep after 15 minutes without traffic, and th
 
 <a name="daily-kural"></a>
 <div align="center">
-  <img src="assets/en/olai.svg" alt="Thirukkural 366 (Curbing of Desire, Thiruvalluvar Year 2057): Desire each soul beguiles; True virtue dreads its wiles" width="100%">
+  <img src="assets/en/olai.svg" alt="Thirukkural 367 (Curbing of Desire, Thiruvalluvar Year 2057): Who thoroughly rids his life of passion-prompted deed, Deeds of unfailing worth shall do, which, as he plans, succeed" width="100%">
 </div>
 
 <div align="center">
   <details>
-    <summary><img src="assets/en/olai-btn.svg" alt="Kural 366 · Read explanation" width="260" align="absmiddle"></summary>
+    <summary><img src="assets/en/olai-btn.svg" alt="Kural 367 · Read explanation" width="260" align="absmiddle"></summary>
     <br>
-    <img src="assets/en/olai-meaning.svg" alt="Thirukkural 366 · Curbing of Desire (Virtue). Meaning: It is the chief duty of (an ascetic) to watch against desire with (jealous) fear; for it has power to deceive (and destroy) him" width="100%">
+    <img src="assets/en/olai-meaning.svg" alt="Thirukkural 367 · Curbing of Desire (Virtue). Meaning: If a man thoroughly cut off all desire, the deeds, which confer immortality, will come to him, in the path in which he seeks them" width="100%">
   </details>
 </div>
 
